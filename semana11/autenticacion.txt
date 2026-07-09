@@ -1,0 +1,13 @@
+l login en una aplicación es el proceso mediante el cual un usuario ingresa sus credenciales 
+(como usuario y contraseña) para acceder a su cuenta. Ejemplo cuando vamos a ingresar a moodle, este 
+proceso es de autenticación y que no cualquier persona acceda a nuestra info. personal.
+
+Algunas rutas deben estar protegidas porque contienen información sensible o funciones que solo deben ser acesibles
+a usuarios autorizados. Por ejemplo, datos personales, información financiera, configuraciones de 
+cuenta o funciones administrativas. Proteger estas rutas ayuda a evitar accesos no autorizados, garantizando
+la seguridad y privacidad de los usuarios y la integridad del sistema.
+
+No debería exponerse públicamente información confidencial o personal, como contraseñas, 
+números de identificación, datos bancarios,etc.
+La protección de esta información es fundamental para mantener la confianza y cumplir con las
+normativas de protección de datos.

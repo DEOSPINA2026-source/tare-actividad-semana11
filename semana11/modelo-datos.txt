@@ -1,0 +1,11 @@
+Entidad: Evento
+Campos principales: 
+
+id: 19503236
+titulo:Encuentros eventuales de SDP
+descripcion:APOYO A LA FACILITACIÓN DE PROGRAMACIÓN, 
+ORGANIZACIÓN Y EJECUCIÓN DE EVENTOS COMUNITARIOS.
+fecha: 31 DE AGOSTO DE 2092
+lugar: SANTIAGO DEL PAVIMENTO.
+Propósito:Registrar los eventos organizados por la comunidad,
+facilitando la difusión y participación en actividades.

@@ -1,0 +1,32 @@
+Función para mostrar la sección de creación de causa
+mostrarFormularioCrearCausa() {
+    // Código para renderizar formulario
+    Título: [______________________________]
+    Descripción: [___________________________]
+    Fecha límite: [____/____/______]
+    Botón: [Crear Causa]
+}
+
+// Función para mostrar la lista de causas disponibles
+mostrarListaCausas() {
+    // Cada causa se representa con su título, descripción, contador y botón
+    causa1 = {
+        titulo: "Campaña de reciclaje en campus",
+        descripcion: "Promover la separación de residuos",
+        apoyos: 25,
+        botonApoyar: true
+    }
+    causa2 = {
+        titulo: "Feria de voluntariado",
+        descripcion: "Organizar actividades de ayuda comunitaria",
+        apoyos: 40,
+        botonApoyar: true
+    }
+    causa3 = {
+        titulo: "Taller de habilidades digitales",
+        descripcion: "Capacitación para estudiantes",
+        apoyos: 15,
+        botonApoyar: true
+    }
+    // Renderizar cada causa en la interfaz
+}
